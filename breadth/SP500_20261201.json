@@ -3,9 +3,9 @@
   "tt8_pct": 19.2,
   "tt7_count": 50,
   "trend_ex_rs_pct": 22.2,
-  "nh52": 7,
+  "nh52": 8,
   "nl52": 0,
-  "net_hl": 7,
+  "net_hl": 8,
   "above200_pct": 61.4,
   "above50_pct": 63.6,
   "n_universe": 503,
@@ -15,5 +15,5 @@
   "market": "SP500",
   "data_date": "20261201",
   "source": "live",
-  "generated_at": "2026-12-02T06:38:02"
+  "generated_at": "2026-12-02T16:36:08"
 }
