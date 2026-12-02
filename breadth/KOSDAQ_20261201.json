@@ -1,13 +1,13 @@
 {
-  "tt8_count": 38,
-  "tt8_pct": 2.19,
-  "tt7_count": 49,
-  "trend_ex_rs_pct": 2.19,
-  "nh52": 45,
-  "nl52": 6,
-  "net_hl": 39,
-  "above200_pct": 15.16,
-  "above50_pct": 30.37,
+  "tt8_count": 39,
+  "tt8_pct": 2.25,
+  "tt7_count": 47,
+  "trend_ex_rs_pct": 2.25,
+  "nh52": 42,
+  "nl52": 90,
+  "net_hl": -48,
+  "above200_pct": 15.04,
+  "above50_pct": 30.2,
   "n_universe": 1885,
   "n_valid": 1735,
   "status": "live",
@@ -15,5 +15,5 @@
   "market": "KOSDAQ",
   "data_date": "20261201",
   "source": "live",
-  "generated_at": "2026-12-01T16:27:32"
+  "generated_at": "2026-12-03T06:26:36"
 }
