@@ -1,0 +1,19 @@
+{
+  "tt8_count": 60,
+  "tt8_pct": 2.32,
+  "tt7_count": 77,
+  "trend_ex_rs_pct": 2.32,
+  "nh52": 65,
+  "nl52": 25,
+  "net_hl": 40,
+  "above200_pct": 16.2,
+  "above50_pct": 34.11,
+  "n_universe": 2755,
+  "n_valid": 2586,
+  "status": "live",
+  "hilo_basis": "intraday",
+  "market": "KR_TOTAL",
+  "data_date": "20261207",
+  "source": "live",
+  "generated_at": "2026-12-07T16:27:48"
+}

@@ -12,7 +12,6 @@ ADP	Automatic Data Processing
 ADSK	Autodesk
 AEE	Ameren
 AEP	American Electric Power
-AES	AES Corporation
 AFL	Aflac
 AIG	American International Group
 AIZ	Assurant
@@ -388,6 +387,7 @@ REG	Regency Centers
 REGN	Regeneron Pharmaceuticals
 RF	Regions Financial Corporation
 RJF	Raymond James Financial
+RKT	Rocket Companies
 RL	Ralph Lauren Corporation
 RMD	ResMed
 ROK	Rockwell Automation
@@ -405,6 +405,7 @@ SJM	J.M. Smucker Company (The)
 SKYD	Skydance
 SLB	Schlumberger
 SMCI	Supermicro
+SN	SharkNinja
 SNA	Snap-on
 SNDK	Sandisk
 SNPS	Synopsys
@@ -427,7 +428,6 @@ SYY	Sysco
 T	AT&T
 TDG	TransDigm Group
 TDY	Teledyne Technologies
-TECH	Bio-Techne
 TEL	TE Connectivity
 TER	Teradyne
 TFC	Truist Financial
