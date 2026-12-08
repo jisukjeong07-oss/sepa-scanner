@@ -1,13 +1,13 @@
 {
-  "tt8_count": 20,
-  "tt8_pct": 2.36,
-  "tt7_count": 32,
-  "trend_ex_rs_pct": 2.36,
-  "nh52": 16,
-  "nl52": 11,
-  "net_hl": 5,
-  "above200_pct": 16.39,
-  "above50_pct": 34.55,
+  "tt8_count": 19,
+  "tt8_pct": 2.24,
+  "tt7_count": 34,
+  "trend_ex_rs_pct": 2.24,
+  "nh52": 14,
+  "nl52": 35,
+  "net_hl": -21,
+  "above200_pct": 16.63,
+  "above50_pct": 34.43,
   "n_universe": 869,
   "n_valid": 848,
   "status": "live",
@@ -15,5 +15,5 @@
   "market": "KOSPI",
   "data_date": "20261207",
   "source": "live",
-  "generated_at": "2026-12-07T16:27:47"
+  "generated_at": "2026-12-09T06:29:08"
 }
