@@ -1,13 +1,13 @@
 {
   "tt8_count": 73,
   "tt8_pct": 2.82,
-  "tt7_count": 84,
+  "tt7_count": 86,
   "trend_ex_rs_pct": 2.82,
-  "nh52": 53,
-  "nl52": 10,
-  "net_hl": 43,
-  "above200_pct": 20.19,
-  "above50_pct": 45.75,
+  "nh52": 51,
+  "nl52": 121,
+  "net_hl": -70,
+  "above200_pct": 20.31,
+  "above50_pct": 45.91,
   "n_universe": 2753,
   "n_valid": 2590,
   "status": "live",
@@ -15,5 +15,5 @@
   "market": "KR_TOTAL",
   "data_date": "20261210",
   "source": "live",
-  "generated_at": "2026-12-10T16:32:10"
+  "generated_at": "2026-12-12T06:25:43"
 }
