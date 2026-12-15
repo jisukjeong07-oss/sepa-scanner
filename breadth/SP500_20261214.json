@@ -1,13 +1,13 @@
 {
-  "tt8_count": 64,
-  "tt8_pct": 12.8,
-  "tt7_count": 55,
-  "trend_ex_rs_pct": 13.2,
-  "nh52": 3,
-  "nl52": 13,
+  "tt8_count": 66,
+  "tt8_pct": 13.2,
+  "tt7_count": 53,
+  "trend_ex_rs_pct": 13.4,
+  "nh52": 2,
+  "nl52": 12,
   "net_hl": -10,
-  "above200_pct": 48.8,
-  "above50_pct": 35.2,
+  "above200_pct": 49.0,
+  "above50_pct": 36.8,
   "n_universe": 503,
   "n_valid": 500,
   "status": "live",
@@ -15,5 +15,5 @@
   "market": "SP500",
   "data_date": "20261214",
   "source": "live",
-  "generated_at": "2026-12-15T06:28:42"
+  "generated_at": "2026-12-15T16:28:10"
 }
