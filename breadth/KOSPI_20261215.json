@@ -4,10 +4,10 @@
   "tt7_count": 24,
   "trend_ex_rs_pct": 3.18,
   "nh52": 18,
-  "nl52": 15,
-  "net_hl": 3,
-  "above200_pct": 18.4,
-  "above50_pct": 42.57,
+  "nl52": 40,
+  "net_hl": -22,
+  "above200_pct": 18.04,
+  "above50_pct": 42.69,
   "n_universe": 869,
   "n_valid": 848,
   "status": "live",
@@ -15,5 +15,5 @@
   "market": "KOSPI",
   "data_date": "20261215",
   "source": "live",
-  "generated_at": "2026-12-15T16:27:44"
+  "generated_at": "2026-12-17T06:25:20"
 }
