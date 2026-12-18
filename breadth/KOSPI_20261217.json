@@ -1,0 +1,19 @@
+{
+  "tt8_count": 26,
+  "tt8_pct": 3.07,
+  "tt7_count": 32,
+  "trend_ex_rs_pct": 3.07,
+  "nh52": 14,
+  "nl52": 41,
+  "net_hl": -27,
+  "above200_pct": 19.46,
+  "above50_pct": 46.7,
+  "n_universe": 869,
+  "n_valid": 848,
+  "status": "live",
+  "hilo_basis": "intraday",
+  "market": "KOSPI",
+  "data_date": "20261217",
+  "source": "live",
+  "generated_at": "2026-12-19T06:26:05"
+}
