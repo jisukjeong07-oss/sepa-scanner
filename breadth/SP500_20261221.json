@@ -1,0 +1,19 @@
+{
+  "tt8_count": 74,
+  "tt8_pct": 14.8,
+  "tt7_count": 60,
+  "trend_ex_rs_pct": 16.2,
+  "nh52": 2,
+  "nl52": 5,
+  "net_hl": -3,
+  "above200_pct": 54.4,
+  "above50_pct": 42.6,
+  "n_universe": 503,
+  "n_valid": 500,
+  "status": "live",
+  "hilo_basis": "intraday",
+  "market": "SP500",
+  "data_date": "20261221",
+  "source": "live",
+  "generated_at": "2026-12-22T06:30:11"
+}
