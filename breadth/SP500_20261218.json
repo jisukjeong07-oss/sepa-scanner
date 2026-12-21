@@ -1,7 +1,7 @@
 {
-  "tt8_count": 76,
-  "tt8_pct": 15.2,
-  "tt7_count": 62,
+  "tt8_count": 75,
+  "tt8_pct": 15.0,
+  "tt7_count": 63,
   "trend_ex_rs_pct": 16.6,
   "nh52": 5,
   "nl52": 2,
@@ -15,5 +15,5 @@
   "market": "SP500",
   "data_date": "20261218",
   "source": "live",
-  "generated_at": "2026-12-19T06:26:22"
+  "generated_at": "2026-12-21T16:31:37"
 }
