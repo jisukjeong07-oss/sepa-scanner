@@ -38,7 +38,6 @@ APH	Amphenol
 APO	Apollo Global Management
 APP	AppLovin
 APTV	Aptiv
-ARE	Alexandria Real Estate Equities
 ARES	Ares Management
 ATO	Atmos Energy
 AVGO	Broadcom
@@ -280,6 +279,7 @@ LIN	Linde plc
 LITE	Lumentum
 LLY	Lilly (Eli)
 LMT	Lockheed Martin
+LNG	Cheniere Energy
 LNT	Alliant Energy
 LOW	Lowe's
 LRCX	Lam Research
@@ -306,7 +306,6 @@ MLM	Martin Marietta Materials
 MMM	3M
 MNST	Monster Beverage
 MO	Altria
-MOS	Mosaic Company (The)
 MPC	Marathon Petroleum
 MPWR	Monolithic Power Systems
 MRK	Merck & Co.
@@ -390,6 +389,7 @@ RJF	Raymond James Financial
 RKT	Rocket Companies
 RL	Ralph Lauren Corporation
 RMD	ResMed
+ROIV	Roivant Sciences
 ROK	Rockwell Automation
 ROL	Rollins, Inc.
 ROP	Roper Technologies
