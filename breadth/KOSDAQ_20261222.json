@@ -1,19 +1,19 @@
 {
   "tt8_count": 51,
   "tt8_pct": 2.92,
-  "tt7_count": 59,
+  "tt7_count": 57,
   "trend_ex_rs_pct": 2.92,
-  "nh52": 41,
-  "nl52": 18,
-  "net_hl": 23,
+  "nh52": 40,
+  "nl52": 105,
+  "net_hl": -65,
   "above200_pct": 21.18,
-  "above50_pct": 52.03,
-  "n_universe": 1886,
+  "above50_pct": 51.8,
+  "n_universe": 1887,
   "n_valid": 1747,
   "status": "live",
   "hilo_basis": "intraday",
   "market": "KOSDAQ",
   "data_date": "20261222",
   "source": "live",
-  "generated_at": "2026-12-22T16:27:42"
+  "generated_at": "2026-12-24T06:32:01"
 }
