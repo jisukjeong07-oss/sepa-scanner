@@ -1,0 +1,19 @@
+{
+  "tt8_count": 56,
+  "tt8_pct": 3.2,
+  "tt7_count": 60,
+  "trend_ex_rs_pct": 3.2,
+  "nh52": 41,
+  "nl52": 16,
+  "net_hl": 25,
+  "above200_pct": 21.53,
+  "above50_pct": 53.4,
+  "n_universe": 1888,
+  "n_valid": 1751,
+  "status": "live",
+  "hilo_basis": "intraday",
+  "market": "KOSDAQ",
+  "data_date": "20261224",
+  "source": "live",
+  "generated_at": "2026-12-24T16:30:06"
+}
